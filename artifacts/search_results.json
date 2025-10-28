@@ -1,0 +1,36 @@
+[
+  {
+    "query": "Primary Health Care Evaluation Indicators Canada site:.edu .org .gov",
+    "items": []
+  },
+  {
+    "query": "Primary Health Care Evaluation Indicators Canada site:github.com",
+    "items": [
+      {
+        "title": "DHS-Indicators-SPSS/Chap15_WE/WE_EMPW_IR.sps at master \u00b7 DHSProgram/DHS-Indicators-SPSS",
+        "url": "https://github.com/DHSProgram/DHS-Indicators-SPSS/blob/master/Chap15_WE/WE_EMPW_IR.sps",
+        "snippet": null
+      },
+      {
+        "title": "GitHub - impact-initiatives/impactR4PHU: Set of quality checks / cleaning / analysis / output functions related to public health outcome indicators.",
+        "url": "https://github.com/impact-initiatives/impactR4PHU",
+        "snippet": null
+      },
+      {
+        "title": "DGBassaniLab \u00b7 GitHub",
+        "url": "https://github.com/DGBassaniLab",
+        "snippet": null
+      },
+      {
+        "title": "GitHub - asacarny/hospital-compare: Code to process the public use CMS Hospital Compare data",
+        "url": "https://github.com/asacarny/hospital-compare",
+        "snippet": null
+      },
+      {
+        "title": "GitHub - BID-DATA/indicators_health_secondary_data: Repository with scripts for processing health indicators from the IHME and WHO.",
+        "url": "https://github.com/BID-DATA/indicators_health_secondary_data",
+        "snippet": null
+      }
+    ]
+  }
+]

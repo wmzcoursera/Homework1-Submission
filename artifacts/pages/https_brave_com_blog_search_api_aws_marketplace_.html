@@ -1,0 +1,828 @@
+<!DOCTYPE html><html lang="en" data-theme="light" class="js is-chrome is-windows is-desktop"><head><script type="text/javascript" src="https://brave.com/bfvj6M8fYXG7A1AkmA4L-vCzMzULACO9HpofJyI3-n_-3OV38NTg8v4sAm0_eyNNrmhgpDSOSDLdUDhHFO-qY9RB2Tdy23IpW90TmXYRfZ2nGl-4quZpyAbQQ3wSM68yJfanIowOmNeIFU_zyjWgOOYwCdW9tmqPXoA_g6k_duU="></script>
+    <meta charset="UTF-8">
+
+    <script src="/static-assets/js/ie-shims.js"></script>
+
+    
+
+    <script id="localization-script" data-languages="{&quot;en&quot;:{&quot;dismiss&quot;:&quot;Dismiss&quot;,&quot;message&quot;:&quot;This page is also available in English. Would you like to switch languages?&quot;,&quot;url&quot;:&quot;/blog/search-api-aws-marketplace/&quot;,&quot;yes&quot;:&quot;Yes&quot;},&quot;ja&quot;:{&quot;dismiss&quot;:&quot;閉じる&quot;,&quot;message&quot;:&quot;このページは日本語でもご覧になれます。言語を変更しますか？&quot;,&quot;url&quot;:&quot;/ja/blog/search-api-aws-marketplace/&quot;,&quot;yes&quot;:&quot;はい&quot;}}" src="/js/localization.d2810ab5f2ea8196684d4401eb2d6141b282415d9ea3d14e827ecdce7ad7173f.min.js" data-integrity="sha256-0oEKtfLqgZZoTUQB6y1hQbKCQV2eo9FOgn7NznrXFz8="></script>
+
+    
+    <meta name="description" content="Brave Search API available in the new AI Agents and Tools category of AWS Marketplace, providing real-time Web data for AI, LLMs, and search applications.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+        <meta name="apple-itunes-app" content="app-id=1052879175, affiliate-data=pt=117981002&amp;ct=smartbanner">
+    
+    <meta property="og:title" content="Brave Software announces availability of the Brave Search API in the new AWS Marketplace AI Agents and Tools category | Brave">
+<meta property="og:description" content="Brave Search API available in the new AI Agents and Tools category of AWS Marketplace, providing real-time Web data for AI, LLMs, and search applications.">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://brave.com/blog/search-api-aws-marketplace/">
+<meta property="og:locale" content="en">
+<meta property="og:locale:alternate" content="ja">
+<meta property="og:image" content="https://brave.com/blog/search-api-aws-marketplace/images/featured.jpg">
+<meta property="article:published_time" content="2025-07-16T00:00:00+00:00">
+<meta property="article:modified_time" content="2025-07-16T00:00:00+00:00"><meta property="og:site_name" content="Brave">
+    <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://brave.com/blog/search-api-aws-marketplace/images/featured.jpg">
+<meta name="twitter:title" content="Brave Software announces availability of the Brave Search API in the new AWS Marketplace AI Agents and Tools category | Brave">
+<meta name="twitter:description" content="Brave Search API available in the new AI Agents and Tools category of AWS Marketplace, providing real-time Web data for AI, LLMs, and search applications.">
+<meta name="twitter:site" content="@brave">
+<meta name="twitter:creator" content="@brave">
+
+    <meta itemprop="name" content="Brave Software announces availability of the Brave Search API in the new AWS Marketplace AI Agents and Tools category | Brave">
+<meta itemprop="description" content="Brave Search API available in the new AI Agents and Tools category of AWS Marketplace, providing real-time Web data for AI, LLMs, and search applications.">
+<meta itemprop="datePublished" content="2025-07-16T00:00:00+00:00">
+<meta itemprop="dateModified" content="2025-07-16T00:00:00+00:00">
+<meta itemprop="wordCount" content="648">
+<meta itemprop="image" content="https://brave.com/blog/search-api-aws-marketplace/images/featured.jpg">
+<meta id="js-params" name="js-params" content="{&quot;downloadBetaForAndroid&quot;:&quot;Get Beta for Android&quot;,&quot;downloadBetaForIOs&quot;:&quot;Get Beta for iOS&quot;,&quot;downloadBetaForLinux&quot;:&quot;Get Beta for Linux&quot;,&quot;downloadBetaForMacOs&quot;:&quot;Get Beta for macOS&quot;,&quot;downloadBetaForWindows&quot;:&quot;Get Beta for Windows&quot;,&quot;downloadBraveForAndroid&quot;:&quot;Get Brave for Android&quot;,&quot;downloadBraveForIOs&quot;:&quot;Get Brave for iOS&quot;,&quot;downloadBraveForLinux&quot;:&quot;Get Brave for Linux&quot;,&quot;downloadBraveForMacOs&quot;:&quot;Get Brave for macOS&quot;,&quot;downloadBraveForWindows&quot;:&quot;Get Brave for Windows&quot;,&quot;downloadDevForMacOs&quot;:&quot;Download Dev for macOS&quot;,&quot;downloadDevForWindows&quot;:&quot;Download Dev for Windows&quot;,&quot;downloadNightlyForAndroid&quot;:&quot;Get Nightly for Android&quot;,&quot;downloadNightlyForLinux&quot;:&quot;Get Nightly for Linux&quot;,&quot;downloadNightlyForMacOs&quot;:&quot;Get Nightly for macOS&quot;,&quot;downloadNightlyForWindows&quot;:&quot;Get Nightly for Windows&quot;,&quot;downloadUrlBase&quot;:&quot;https://laptop-updates.brave.com&quot;,&quot;notAvailableForAndroid&quot;:&quot;Not Available for Android&quot;,&quot;notAvailableForIOs&quot;:&quot;Not Available for iOS&quot;,&quot;notAvailableForLinux&quot;:&quot;Not Available for Linux&quot;,&quot;notAvailableForMacOs&quot;:&quot;Not Available for macOS&quot;,&quot;notAvailableForWindows&quot;:&quot;Not Available for Windows&quot;}">
+
+    <title>Brave Software announces availability of the Brave Search API in the new AWS Marketplace AI Agents and Tools category | Brave</title>
+
+    <link rel="canonical" href="https://brave.com/blog/search-api-aws-marketplace/">
+    
+    <link rel="alternate" href="https://brave.com/blog/search-api-aws-marketplace/" hreflang="en">
+    <link rel="alternate" href="https://brave.com/ja/blog/search-api-aws-marketplace/" hreflang="ja">
+<link rel="alternate" href="https://brave.com/blog/search-api-aws-marketplace/" hreflang="x-default">
+
+
+    <link rel="preconnect" href="https://laptop-updates.brave.com">
+    <link rel="preconnect" href="https://referrals.brave.com">
+
+    
+
+    <link rel="icon" type="images/x-icon" href="/favicon.ico">
+    <link rel="icon" type="image/png" href="https://brave.com/static-assets/images/cropped-brave_appicon_release-32x32.png" sizes="32x32">
+    <link rel="icon" type="image/png" href="https://brave.com/static-assets/images/cropped-brave_appicon_release-192x192.png" sizes="192x192">
+    <link rel="apple-touch-icon" href="https://brave.com/static-assets/images/cropped-brave_appicon_release-180x180.png">
+
+    
+
+    <link rel="stylesheet" href="/static-assets/css/main.min.83d159ca4b207756e8289f11e5b79629322edb5e8f2a48be8fe624bf413e2dfa.css" integrity="sha256-g9FZyksgd1boKJ8R5beWKTIu216PKki+j+Ykv0E+Lfo=" crossorigin="anonymous">
+
+    
+
+    <link rel="stylesheet" href="/static-assets/css/fonts-latin.min.e207b9357b68ec783b0e1f403686906eb346848ac6a311fca5bf053703866d3a.css" integrity="sha256-4ge5NXto7Hg7Dh9ANoaQbrNGhIrGoxH8pb8FNwOGbTo=" crossorigin="anonymous">
+
+    <noscript><link rel="stylesheet" href="/static-assets/css/noscript.min.5e05ad52fba8e85b3daed57c7cd3ab690a376aacf13513ab4303401f3d3fe2d5.css" integrity="sha256-XgWtUvuo6Fs9rtV8fNOraQo3aqzxNROrQwNAHz0/4tU=" crossorigin="anonymous" />
+    </noscript>
+    <script src="/js/set-platform.a4b5c2cf36a94e5497142976e089e61ddf9a6d0c32d31f609e1372832c5f1d32.min.js" data-integrity="sha256-pLXCzzapTlSXFCl24InmHd+abQwy0x9gnhNygyxfHTI="></script>
+    
+
+    <style>
+        :root {
+            --footnotes: "Footnotes";
+        }
+    </style>
+
+    
+        <script data-is-404="false" data-matomo-id="2" src="/static-assets/js/analysis.js"></script>
+
+<link rel="preconnect" href="https://analytics.brave.com">
+<script type="text/javascript" src="/matomo.js"></script>
+<noscript style="position:absolute;bottom:0"><img src="https://analytics.brave.com/piwik.php?idsite=2&rec=1" style="border:0;" alt=""></noscript>
+
+    
+<style id="svelte-165ih6g">:host{display:inline-block}.leo-dropdown.svelte-165ih6g.svelte-165ih6g{cursor:pointer;-webkit-tap-highlight-color:transparent}.leo-dropdown.svelte-165ih6g button.svelte-165ih6g{all:unset}.leo-dropdown.svelte-165ih6g .click-target.svelte-165ih6g{flex:1;pointer-events:none}</style><style id="svelte-csg3p0">.leo-control.svelte-csg3p0.svelte-csg3p0{--foreground:var(--leo-color-text-primary);--base:var(--leo-color-container-background);--primary:var(--leo-control-color, var(--base));--radius:var(--leo-control-radius, var(--leo-radius-m));--padding:var(--leo-control-padding, 11px var(--leo-spacing-m));--font:var(--leo-control-font, var(--leo-font-default-regular));--leo-icon-size:var(--leo-control-icon-size, 20px);--leo-icon-color:var(
+    --leo-control-icon-color,
+    var(--leo-color-icon-default)
+  );--gap:var(--leo-control-label-gap, var(--leo-spacing-s));--direction:var(--leo-control-label-direction, column);--color:var(--leo-control-text-color, var(--leo-color-text-primary));--color-hover:var(--color);--color-focus:var(--color);--background:var(--primary);--background-hover:var(--background);--background-focus:var(--background);--shadow: ;--shadow-hover:var(--shadow);--shadow-focus:var(
+    --leo-control-focus-effect,
+    var(--leo-effect-focus-state)
+  );--border-color:var(--leo-control-border-color, transparent);--border-color-hover:var(--leo-control-border-color, transparent);--border-color-focus:var(--leo-control-border-color, transparent);--border-color-error:var(
+    --leo-control-border-color,
+    var(--leo-color-systemfeedback-error-icon)
+  );--border-color-error-hover:var(
+    --leo-control-border-color,
+    var(--leo-color-red-50)
+  );display:flex;flex-direction:var(--direction);justify-content:stretch;font:var(--font);gap:var(--gap);transition:color 0.2s ease-in-out}.leo-control.svelte-csg3p0 .content.svelte-csg3p0{flex:1;padding:0 var(--leo-spacing-s)}.leo-control.svelte-csg3p0 .extra-content.svelte-csg3p0:empty{display:none}.leo-control.svelte-csg3p0:not([aria-disabled=true]) .container.svelte-csg3p0:hover{color:var(--color-hover);background:var(--background-hover);box-shadow:var(--shadow-hover);border-color:var(--border-color-hover)}.leo-control.svelte-csg3p0:not([aria-disabled=true]) .container.svelte-csg3p0:has(*:focus-visible):not(:has(.extra-content:focus-within)),.leo-control:not([aria-disabled=true]).isFocused.svelte-csg3p0 .container.svelte-csg3p0:not(:has(.extra-content:focus-within)){color:var(--color-focus);background:var(--background-focus);box-shadow:var(--shadow-focus);border-color:var(--border-color-focus)}.leo-control:not([aria-disabled=true]).error.svelte-csg3p0.svelte-csg3p0{color:var(--leo-color-systemfeedback-error-icon)}.leo-control:not([aria-disabled=true]).error.svelte-csg3p0 .container.svelte-csg3p0:hover:not(:has(*:focus-visible)){border-color:var(--border-color-error-hover)}.leo-control.isSmall.svelte-csg3p0.svelte-csg3p0{--leo-icon-size:16px;--font:var(--leo-control-font, var(--leo-font-small-regular));--padding:var(--leo-control-padding, var(--leo-spacing-m));--gap:var(--leo-control-label-gap, 2px)}.leo-control.isLarge.svelte-csg3p0.svelte-csg3p0{--leo-icon-size:22px;--padding:var(--leo-control-padding, 14px var(--leo-spacing-l));--gap:var(--leo-control-label-gap, 12px)}.leo-control.isFilled.svelte-csg3p0.svelte-csg3p0{--background:var(--leo-color-container-highlight);--shadow-hover:var(--leo-effect-elevation-01);--border-color:transparent;--border-color-hover:var(--leo-color-divider-subtle)}@supports (color: color-mix(in srgb, transparent, transparent)){.leo-control.isFilled.svelte-csg3p0.svelte-csg3p0{--background:color-mix(in srgb, var(--primary), var(--foreground) 10%);--border-color-hover:var(
+      --leo-control-border-color,
+      color-mix(in srgb, var(--primary), var(--foreground) 20%)
+    )}}.leo-control.isOutline.svelte-csg3p0.svelte-csg3p0{--background:var(--primary);--border-color:var(
+    --leo-control-border-color,
+    var(--leo-color-divider-subtle)
+  );--border-color-hover:var(
+    --leo-control-border-color,
+    var(--leo-color-neutral-30)
+  );--shadow-hover:var(--leo-effect-elevation-01)}@supports (color: color-mix(in srgb, transparent, transparent)){.leo-control.isOutline.svelte-csg3p0.svelte-csg3p0{--border-color-hover:var(
+      --leo-control-border-color,
+      color-mix(in srgb, var(--primary), var(--foreground) 20%)
+    )}}.leo-control.isPlain.svelte-csg3p0.svelte-csg3p0{--background:transparent;--padding:none;--border-color:transparent;--border-color-hover:transparent;--shadow-hover:none;--font:inherit;--leo-icon-size:1.43em}.leo-control.error.svelte-csg3p0.svelte-csg3p0{--border-color:var(--border-color-error)}.leo-control.svelte-csg3p0 .control.svelte-csg3p0{flex:1}.leo-control.svelte-csg3p0 .container.svelte-csg3p0{display:flex;flex-direction:row;justify-content:space-between;align-items:center;gap:var(--leo-spacing-m);border-radius:var(--radius);padding:var(--padding);color:var(--color);background:var(--background);box-shadow:var(--shadow);border:1px solid var(--border-color);transition:box-shadow 0.2s ease-in-out, border-color 0.2s ease-in-out;cursor:pointer}.leo-control[aria-disabled=true].svelte-csg3p0 .container.svelte-csg3p0{--background:var(--leo-color-container-disabled);color:var(--leo-color-text-disabled);cursor:not-allowed}.leo-control.svelte-csg3p0 .label-row.svelte-csg3p0{display:flex;flex-direction:row;gap:var(--leo-spacing-s)}.leo-control.svelte-csg3p0 .label-row.svelte-csg3p0:empty{display:none}.leo-control.svelte-csg3p0 .required-indicator.svelte-csg3p0{color:var(--leo-color-systemfeedback-error-icon)}</style><style id="svelte-mcxj4j">.leoIcon.svelte-mcxj4j.svelte-mcxj4j{--icon-width:var(--leo-icon-width, var(--leo-icon-size, 24px));--icon-height:var(--leo-icon-height, var(--leo-icon-size, 24px));--icon-color:var(--leo-icon-color, currentColor);width:var(--icon-width);height:var(--icon-height);flex-shrink:0}.leoIcon.svelte-mcxj4j .icon.svelte-mcxj4j,.leoIcon.svelte-mcxj4j svg{width:100%;height:100%}.leoIcon.svelte-mcxj4j .icon.svelte-mcxj4j:not(.color){background:var(--icon-color);-webkit-mask-image:var(--icon-url);mask-image:var(--icon-url);-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat;-webkit-mask-position:center;mask-position:center}.leoIcon.svelte-mcxj4j .icon.color.svelte-mcxj4j{background:var(--icon-url);background-repeat:no-repeat;background-position:center}</style><style id="svelte-1i4enbz">:host{display:inline-block}.leo-menu.svelte-1i4enbz.svelte-1i4enbz{-webkit-tap-highlight-color:transparent}.leo-menu.svelte-1i4enbz .leo-menu-popup.svelte-1i4enbz{background:var(--leo-color-container-background);box-shadow:var(--leo-effect-elevation-03);transform-origin:top left;animation:svelte-1i4enbz-menuIn 150ms ease-out;overflow:auto;border:1px solid var(--leo-color-divider-subtle);border-radius:var(--leo-radius-m);min-width:var(--leo-menu-control-width);display:flex;flex-direction:column;gap:var(--leo-spacing-s)}@keyframes svelte-1i4enbz-menuIn{from{opacity:0;transform:scale(0.95)}to{opacity:1;transform:scale(1)}}.leo-menu-popup ::slotted(*),.leo-menu-popup > *{--leo-menu-item-margin:var(--leo-menu-item-margin-top, 0) var(--leo-spacing-s) var(--leo-menu-item-margin-bottom, 0) var(--leo-spacing-s);--leo-menu-item-padding:var(--leo-spacing-m) var(--leo-spacing-xl);--leo-menu-item-border-radius:var(--leo-spacing-s)}.leo-menu-popup ::slotted(leo-option:nth-child(1 of :not([slot]))),.leo-menu-popup ::slotted(leo-menu-item:nth-child(1 of :not([slot]))),.leo-menu-popup leo-option:first-child,.leo-menu-popup leo-menu-item:first-child{--leo-menu-item-margin-top:var(--leo-spacing-s)}.leo-menu-popup ::slotted(leo-option:nth-last-child(1 of :not([slot]))),.leo-menu-popup ::slotted(leo-menu-item:nth-last-child(1 of :not([slot]))),.leo-menu-popup leo-option:last-child,.leo-menu-popup leo-menu-item:last-child{--leo-menu-item-margin-bottom:var(--leo-spacing-s)}.leo-menu-popup ::slotted(leo-title),.leo-menu-popup leo-title{padding:var(--leo-spacing-l);background:var(--leo-color-page-background);font:var(--leo-font-components-label);color:var(--leo-color-text-secondary)}:where(.leo-menu-popup) ::slotted(leo-menu-item),:where(.leo-menu-popup) ::slotted(leo-option),:where(.leo-menu-popup) > leo-menu-item,:where(.leo-menu-popup) > leo-option{all:unset;cursor:pointer;margin:var(--leo-menu-item-margin);border-radius:var(--leo-menu-item-border-radius);padding:var(--leo-menu-item-padding);display:revert}:where(.leo-menu-popup) ::slotted(leo-menu-item:hover),:where(.leo-menu-popup) ::slotted(leo-option:hover),:where(.leo-menu-popup) > leo-menu-item:hover,:where(.leo-menu-popup) > leo-option:hover{background:var(--leo-color-container-highlight)}:where(.leo-menu-popup) ::slotted(leo-option[aria-selected]),:where(.leo-menu-popup) ::slotted(leo-menu-item[aria-selected]),:where(.leo-menu-popup) ::slotted(leo-option:active),:where(.leo-menu-popup) ::slotted(leo-menu-item:active),:where(.leo-menu-popup) > leo-option[aria-selected],:where(.leo-menu-popup) > leo-menu-item[aria-selected],:where(.leo-menu-popup) > leo-option:active,:where(.leo-menu-popup) > leo-menu-item:active{background:var(--leo-color-container-interactive);color:var(--leo-color-text-interactive)}:where(.leo-menu-popup) ::slotted(leo-option:focus-visible),:where(.leo-menu-popup) ::slotted(leo-menu-item:focus-visible),:where(.leo-menu-popup) > leo-option:focus-visible,:where(.leo-menu-popup) > leo-menu-item:focus-visible{box-shadow:0px 0px 0px 1.5px rgba(255, 255, 255, 0.5), 0px 0px 4px 2px #423eee}</style></head>
+
+
+    
+
+<body class="blog-search-api-aws-marketplace-page is-page js-loading">
+    <div id="root">
+        
+            <div class="site-header-wrapper has-subnav absolute top-0 z-40 w-full lg:fixed"><aside id="ls-banner" class="hidden overflow-hidden bg-[#0d0f14] text-[#DBDEE2]" data-theme="dark">
+  <div class="mx-auto flex flex-col items-center justify-center gap-x-6 gap-y-4 py-3 pl-6 pr-4 sm:flex-row lg:max-w-7xl">
+    <p id="ls-message" class="p-0 text-[1.25rem] sm:text-[1rem] leading-[1.6] font-inter"></p>
+    <div class="grid w-[min(100%,250px)] grid-cols-2 gap-x-3">
+      <button id="ls-url" class="leoButton isMedium isFilled text-center" data-track-event="" data-event-category="Research" data-event-action="Language suggestion banner" data-event-name="(Language suggestion banner): Yes" data-theme="light">
+        Yes
+      </button>
+      <button id="ls-dismiss" class="leoButton isMedium isPlain" data-track-event="" data-event-category="Research" data-event-action="Language suggestion banner" data-event-name="(Language suggestion banner): Dismiss">
+        Dismiss
+      </button>
+    </div>
+  </div>
+</aside>
+<header class="site-header layout ease-out grid-rows-[var(--site-header-height)_var(--sub-header-height)] overflow-visible font-medium text-text-primary transition-all duration-300">
+    <div class="relative flex w-full items-center justify-between">
+      <a href="https://brave.com/">
+        <img src="/static-assets/images/brave-logo-sans-text.svg" alt="Brave Software home" class="h-10">
+      </a>
+      <input type="checkbox" id="nav-control" class="nav-control hidden">
+      <label for="nav-control" class="toggle-button z-50 lg:hidden">
+        <div data-theme="light" class="nojs-toggle leoButton block isSmall isFilled !px-[16px] !py-[14px]">
+          <div class="nav-icon"></div>
+        </div>
+      </label> 
+      <nav class="site-nav z-40 hidden w-full shadow-[0_8px_40px_0_rgba(0,0,0,0.35)] max-lg:mr-0 max-lg:mt-6 max-lg:rounded-xl max-lg:px-8 lg:contents border-[0.5px] border-divider-strong">
+        
+        <ul class="block list-none items-center justify-start gap-4 p-0 pt-6 lg:ml-8 lg:flex lg:pt-2 max-lg:pb-3"><li class="border-t border-divider-strong border-opacity-40 py-2 first:border-none mt-0 max-lg:first:pb-[0.375rem] max-lg:first:pt-0 lg:border-none lg:pt-0">
+              <span class="nav-item leoButton isTiny isPlainFaint block lg:flex !cursor-text px-0 hover:!text-neutral-30 max-lg:!text-[8px] max-lg:!font-bold max-lg:uppercase max-lg:!tracking-tighter lg:!cursor-default lg:text-text-primary lg:!-tracking-[.36px] dark:lg:text-white !leading-4 !min-h-4 text-neutral-30 dark:text-neutral-50 dark:hover:!text-neutral-50 before:!content-none" tabindex="0" aria-haspopup="true" aria-expanded="false" aria-controls="dropdown-browser">Browser<span class="hidden lg:inline-flex icon mt-px bg-[var(--leo-color-text-tertiary)] [--icon-size:18px] [--icon-url:url(/leo-icons/arrow-small-down.svg)]"></span>
+              </span>
+              
+              <span class="dropdown-content z-30 block border-divider-subtle lg:absolute lg:-ml-6 lg:mt-2 lg:rounded-xl lg:border-[0.5px] lg:bg-white lg:px-6 lg:py-4 lg:shadow-[0_8px_40px_0_rgba(0,0,0,0.20)]" id="dropdown-browser" data-theme="light"><ul class="list-none p-0 lg:flex gap-10"><li class="">
+                      
+                        <span class="hidden lg:block flex pb-0.5 pt-2.5 leading-5 lg:pt-1 lg:!text-[8px] lg:!font-bold lg:uppercase lg:tracking-tighter lg:!text-neutral-30 leoButton isPlainFaint isTiny p-0 cursor-text leading-5 before:!bg-white justify-start">Downloads</span><ul class="p-0 list-none"><li class=""><a href="/download/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Desktop<span class="icon bg-icon-interactive [--icon-size:1em] [--icon-url:url(/leo-icons/download.svg)]"></span></a>
+                          </li><li class=""><a href="/android/" target="_blank" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" rel="noreferrer noopener">Android<span class="icon bg-icon-interactive [--icon-size:1em] [--icon-url:url(/leo-icons/download.svg)]"></span></a>
+                          </li><li class=""><a href="/ios/" target="_blank" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" rel="noreferrer noopener">iOS<span class="icon bg-icon-interactive [--icon-size:1em] [--icon-url:url(/leo-icons/download.svg)]"></span></a>
+                          </li>
+                      </ul>
+                      </li><li class="">
+                      
+                        <span class="font-semibold leoButton isPlainFaint isTiny nav-dropdown relative w-full max-lg:!p-0 max-lg:!leading-6 items-center justify-between lg:pb-1 !text-neutral-70 lg:hover:!text-neutral-30 !cursor-pointer lg:!cursor-text lg:!leading-5 lg:!pl-0 before:!bg-white flex pb-0.5 pt-2.5 leading-5 lg:pt-1 lg:!text-[8px] lg:!font-bold lg:uppercase lg:tracking-tighter lg:!text-neutral-30 leoButton isPlainFaint isTiny p-0 cursor-text leading-5 before:!bg-white justify-start">Features
+                            <span class="lg:hidden transition-transform duration-500 [--icon-size:20px] icon [--icon-url:url(/leo-icons/arrow-small-down.svg)]"></span></span><ul class="lg:col-count-2 lg:columns-2 gap-x-0 p-0 list-none"><li class=""><a href="/shields/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Shields</a>
+                          </li><li class=""><a href="/firewall-vpn/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">VPN</a>
+                          </li><li class=""><a href="/leo/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Leo AI</a>
+                          </li><li class=""><a href="/wallet/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Wallet</a>
+                          </li><li class=""><a href="/brave-rewards/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Rewards</a>
+                          </li><li class=""><a href="/playlist/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Playlist</a>
+                          </li><li class=""><a href="/brave-news/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">News</a>
+                          </li><li class=""><a href="/talk/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Talk</a>
+                          </li><li class=""><a href="/privacy-features/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Advanced privacy</a>
+                          </li><li class=""><a href="/features/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">All features</a>
+                          </li><li class=""><a href="/premium/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Premium</a>
+                          </li>
+                      </ul>
+                      </li></ul>
+              </span>
+            </li><li class="border-t border-divider-strong border-opacity-40 py-2 first:border-none mt-0 max-lg:first:pb-[0.375rem] max-lg:first:pt-0 lg:border-none lg:pt-0">
+              <span class="nav-item leoButton isTiny isPlainFaint block lg:flex !cursor-text px-0 hover:!text-neutral-30 max-lg:!text-[8px] max-lg:!font-bold max-lg:uppercase max-lg:!tracking-tighter lg:!cursor-default lg:text-text-primary lg:!-tracking-[.36px] dark:lg:text-white !leading-4 !min-h-4 text-neutral-30 dark:text-neutral-50 dark:hover:!text-neutral-50 before:!content-none" tabindex="0" aria-haspopup="true" aria-expanded="false" aria-controls="dropdown-bravesearch">Brave Search<span class="hidden lg:inline-flex icon mt-px bg-[var(--leo-color-text-tertiary)] [--icon-size:18px] [--icon-url:url(/leo-icons/arrow-small-down.svg)]"></span>
+              </span>
+              
+              <span class="dropdown-content z-30 block border-divider-subtle lg:absolute lg:-ml-6 lg:mt-2 lg:rounded-xl lg:border-[0.5px] lg:bg-white lg:px-6 lg:py-4 lg:shadow-[0_8px_40px_0_rgba(0,0,0,0.20)]" id="dropdown-bravesearch" data-theme="light"><ul class="list-none p-0 "><li class=""><ul class="p-0 list-none"><li class=""><a href="https://search.brave.com/" target="_blank" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Try Brave Search</a>
+                          </li><li class=""><a href="https://search.brave.com/ask" target="_blank" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Ask Brave</a>
+                          </li><li class=""><a href="/search/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">About Brave Search</a>
+                          </li><li class=""><a href="https://support.brave.app/hc/en-us/articles/4409406835469-What-is-the-Web-Discovery-Project-" target="_blank" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Web Discovery Project</a>
+                          </li>
+                      </ul>
+                      </li></ul>
+              </span>
+            </li><li class="border-t border-divider-strong border-opacity-40 py-2 first:border-none mt-0 max-lg:first:pb-[0.375rem] max-lg:first:pt-0 lg:border-none lg:pt-0">
+              <span class="nav-item leoButton isTiny isPlainFaint block lg:flex !cursor-text px-0 hover:!text-neutral-30 max-lg:!text-[8px] max-lg:!font-bold max-lg:uppercase max-lg:!tracking-tighter lg:!cursor-default lg:text-text-primary lg:!-tracking-[.36px] dark:lg:text-white !leading-4 !min-h-4 text-neutral-30 dark:text-neutral-50 dark:hover:!text-neutral-50 before:!content-none" tabindex="0" aria-haspopup="true" aria-expanded="false" aria-controls="dropdown-whybrave">Why Brave<span class="hidden lg:inline-flex icon mt-px bg-[var(--leo-color-text-tertiary)] [--icon-size:18px] [--icon-url:url(/leo-icons/arrow-small-down.svg)]"></span>
+              </span>
+              
+              <span class="dropdown-content z-30 block border-divider-subtle lg:absolute lg:-ml-6 lg:mt-2 lg:rounded-xl lg:border-[0.5px] lg:bg-white lg:px-6 lg:py-4 lg:shadow-[0_8px_40px_0_rgba(0,0,0,0.20)]" id="dropdown-whybrave" data-theme="light"><ul class="list-none p-0 lg:flex gap-10"><li class=""><ul class="p-0 list-none"><li class=""><a href="/learn/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Browser &amp; search guides</a>
+                              <p class="hidden pb-4 text-[10px] font-semibold leading-3 tracking-tighter text-[#878DA6] lg:block">Privacy, extensions, and the best option for every platform.</p>
+                          </li><li class=""><a href="/web3/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Web3 guides</a>
+                              <p class="hidden pb-4 text-[10px] font-semibold leading-3 tracking-tighter text-[#878DA6] lg:block">Crypto, NFTs, and all things blockchain. Learn the basics of Web3.</p>
+                          </li><li class=""><a href="/glossary/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Privacy glossary</a>
+                              <p class="hidden pb-4 text-[10px] font-semibold leading-3 tracking-tighter text-[#878DA6] lg:block">Short, plain-language intros to common Internet and computer terms.</p>
+                          </li><li class=""><a href="/compare/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Compare</a>
+                              <p class="hidden pb-4 text-[10px] font-semibold leading-3 tracking-tighter text-[#878DA6] lg:block">See how Brave stacks up against other browsers and search engines.</p>
+                          </li><li class=""><a href="/ai/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">AI guides</a>
+                              <p class="hidden pb-4 text-[10px] font-semibold leading-3 tracking-tighter text-[#878DA6] lg:block">LLMs, machine learning, and the foundations of AI, for both users and devs.</p>
+                          </li>
+                      </ul>
+                      </li><li class="border-t border-divider-strong lg:border-0 mt-2 lg:mt-0">
+                      
+                        <span class="uppercase text-light-01 !text-neutral-30 !text-[8px] font-bold tracking-tighter lg:!pt-0 flex pb-0.5 pt-2.5 leading-5 lg:pt-1 lg:!text-[8px] lg:!font-bold lg:uppercase lg:tracking-tighter lg:!text-neutral-30 leoButton isPlainFaint isTiny p-0 cursor-text leading-5 before:!bg-white justify-start">Blogs</span><ul class="p-0 list-none"><li class=""><a href="/blog/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Brave blog</a>
+                          </li><li class=""><a href="/privacy-updates/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Privacy updates</a>
+                          </li><li class=""><a href="/web-standards-at-brave/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Web standards</a>
+                          </li><li class=""><a href="/research/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Research</a>
+                          </li><li class=""><a href="/podcast/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger">Brave podcast</a>
+                          </li>
+                      </ul>
+                      </li></ul>
+              </span>
+            </li><li class="border-t border-divider-strong border-opacity-40 py-2 first:border-none mt-0 max-lg:first:pb-[0.375rem] max-lg:first:pt-0 lg:border-none lg:pt-0">
+              <span class="nav-item leoButton isTiny isPlainFaint block lg:flex !cursor-text px-0 hover:!text-neutral-30 max-lg:!text-[8px] max-lg:!font-bold max-lg:uppercase max-lg:!tracking-tighter lg:!cursor-default lg:text-text-primary lg:!-tracking-[.36px] dark:lg:text-white !leading-4 !min-h-4 text-neutral-30 dark:text-neutral-50 dark:hover:!text-neutral-50 before:!content-none" tabindex="0" aria-haspopup="true" aria-expanded="false" aria-controls="dropdown-scalewithsearchapi">Scale with Search API<span class="hidden lg:inline-flex icon mt-px bg-[var(--leo-color-text-tertiary)] [--icon-size:18px] [--icon-url:url(/leo-icons/arrow-small-down.svg)]"></span>
+              </span>
+              
+              <span class="dropdown-content z-30 block border-divider-subtle lg:absolute lg:-ml-6 lg:mt-2 lg:rounded-xl lg:border-[0.5px] lg:bg-white lg:px-6 lg:py-4 lg:shadow-[0_8px_40px_0_rgba(0,0,0,0.20)]" id="dropdown-scalewithsearchapi" data-theme="light"><ul class="list-none p-0 "><li class=""><ul class="p-0 list-none"><li class=""><a href="/search/api/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Search API overview link click" data-event-name="Search API overview link">Overview</a>
+                          </li><li class=""><a href="https://api-dashboard.search.brave.com/app/plans" target="_blank" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Search API pricing link click" data-event-name="Search API pricing link">Pricing</a>
+                          </li><li class=""><a href="https://api-dashboard.search.brave.com/login" target="_blank" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Search API login/signup link click" data-event-name="Search API login/signup link">Log in / sign up</a>
+                          </li><li class=""><a href="https://api-dashboard.search.brave.com/app/documentation/web-search/get-started" target="_blank" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Search API docs link click" data-event-name="Search API docs link">Docs</a>
+                          </li><li class=""><a href="/search/api/guides/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Search API guides link click" data-event-name="Search API guides link">Guides</a>
+                          </li><li class=""><a href="https://github.com/brave/brave-search-mcp-server" target="_blank" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="MCP server link click" data-event-name="MCP Server link">MCP Server</a>
+                          </li>
+                      </ul>
+                      </li></ul>
+              </span>
+            </li><li class="border-t border-divider-strong border-opacity-40 py-2 first:border-none mt-0 max-lg:first:pb-[0.375rem] max-lg:first:pt-0 lg:border-none lg:pt-0">
+              <span class="nav-item leoButton isTiny isPlainFaint block lg:flex !cursor-text px-0 hover:!text-neutral-30 max-lg:!text-[8px] max-lg:!font-bold max-lg:uppercase max-lg:!tracking-tighter lg:!cursor-default lg:text-text-primary lg:!-tracking-[.36px] dark:lg:text-white !leading-4 !min-h-4 text-neutral-30 dark:text-neutral-50 dark:hover:!text-neutral-50 before:!content-none" tabindex="0" aria-haspopup="true" aria-expanded="false" aria-controls="dropdown-privateadvertising">Advertise<span class="hidden lg:inline-flex icon mt-px bg-[var(--leo-color-text-tertiary)] [--icon-size:18px] [--icon-url:url(/leo-icons/arrow-small-down.svg)]"></span>
+              </span>
+              
+              <span class="dropdown-content z-30 block border-divider-subtle lg:absolute lg:-ml-6 lg:mt-2 lg:rounded-xl lg:border-[0.5px] lg:bg-white lg:px-6 lg:py-4 lg:shadow-[0_8px_40px_0_rgba(0,0,0,0.20)]" id="dropdown-privateadvertising" data-theme="light"><ul class="list-none p-0 lg:flex gap-5"><li class=""><ul class="p-0 list-none"><li class=""><a href="/brave-ads/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Advertise - overview link click" data-event-name="Advertise - overview link">Overview</a>
+                          </li><li class=""><a href="https://ads.brave.com" target="_blank" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Advertise - ads dashboard link click" data-event-name="Advertise - ads dashboard link">Ads Dashboard</a>
+                          </li><li class=""><a href="/brave-ads/audience/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Advertise - audience link click" data-event-name="Advertise - audience link">Audience</a>
+                          </li><li class=""><a href="/brave-ads/casestudies/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Advertise - case studies link click" data-event-name="Advertise - case studies link">Case studies</a>
+                          </li><li class=""><a href="https://ads-help.brave.com/" target="_blank" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Advertise - help center link click" data-event-name="Advertise - help center link">Help center</a>
+                          </li><li class=""><a href="/brave-ads/learn/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Advertise - why brave ads link click" data-event-name="Advertise - why brave ads link">Why Brave Ads?</a>
+                          </li>
+                      </ul>
+                      </li><li class="lg:border-l lg:-my-4 lg:pt-4 border-divider-strong">
+                      
+                        <span class="mt-2 lg:mt-0 hidden lg:block pl-6 flex pb-0.5 pt-2.5 leading-5 lg:pt-1 lg:!text-[8px] lg:!font-bold lg:uppercase lg:tracking-tighter lg:!text-neutral-30 leoButton isPlainFaint isTiny p-0 cursor-text leading-5 before:!bg-white justify-start">Brave ads formats</span><ul class="hidden lg:block pl-6 table-of-contents list-none"><li class="li-before"><a href="/brave-ads/search/" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6 !inline-block" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Advertise - ads format - search link click" data-event-name="Advertise - ads format - search link">Search Ads</a>
+                          </li><li class="li-before"><a href="/brave-ads/browser/#new-tab-takeover" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6 !inline-block" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Advertise - ads format - new tab takeover link click" data-event-name="Advertise - ads format - new tab takeover link">New Tab Takeover</a>
+                          </li><li class="li-before"><a href="/brave-ads/browser/#notification-ads" class="leoButton isTiny isPlainFaint flex items-center gap-1 p-0 max-w-max !leading-6 !text-neutral-70 hover:!text-text-interactive before:!content-none !min-h-4 h-6 !inline-block" data-nav-control="trigger" data-track-event="" data-event-category="Nav Menu CTAs" data-event-action="Advertise - ads format - notification click" data-event-name="Advertise - ads format - notification">Notification Ads</a>
+                          </li>
+                      </ul>
+                      <div class="hidden lg:block border-t border-divider-strong -mr-6 mt-4 py-[0.5rem] pb-[0.7rem] text-center px-4">
+                          <a href="/brave-ads/resources/" class="no-underline font-semibold !text-neutral-70 hover:!text-text-interactive text-[12px] data-track-event" data-event-category="Nav Menu CTAs" data-event-action="Advertise - more ads resources link click" data-event-name="Advertise - more ads resources link">More ads resources</a>
+                        </div></li></ul>
+              </span>
+            </li>
+        </ul>
+        <div class="lg:flex-no-wrap button-block sticky bottom-0 flex flex-grow flex-wrap items-center justify-end gap-3 pb-6 pt-3 before:absolute before:left-0 before:right-0 before:block max-lg:bg-white lg:relative lg:bg-[transparent] lg:p-0 lg:before:hidden"><a id="top-nav-download-button-desktop" data-show-platform="false" class="download leoButton isFilled isSmall [--icon-size:18px] max-lg:w-full [--leo-button-padding:0_12px] transition-opacity duration-500" data-build-channel="release" data-allows-dynamic-ref-code="true" href="https://laptop-updates.brave.com/download/BRV002?bitness=64" data-theme="light"><span class="content">Get Brave</span><span class="icon [--icon-url:url('/leo-icons/download.svg')] bg-[var(--icon-color,currentColor)]"></span></a>
+          <div class="[--leo-button-color:var(--leo-color-text-primary)] contents">
+            <a id="top-nav-try-search-button" class="leoButton isOutline isSmall w-full lg:w-fit [--leo-button-padding:0_12px]" href="https://search.brave.com" target="_blank"><span class="content">Search the Web</span><span class="icon [--icon-size:18px] [--icon-url:url('/leo-icons/search.svg')]"></span></a>
+          </div></div>
+      </nav>
+    </div>
+      <script type="module" src="/vendors/leo/web-components/dropdown.15894b7a45bb76725140cca393f5a8bff97a9521aec2d466a40126ddac220977.js" data-integrity="sha256-FYlLekW7dnJRQMyjk/Wov/l6lSGuwtRmpAEm3awiCXc="></script><div class="subnav full-bleed layout bg-opacity-3 transition-max-height opacity-100 shadow-[inset_0px_4px_7px_-5px_rgba(0,0,0,0.3)] transition-opacity duration-300 ease-out lg:backdrop-blur-md">
+        <div class="flex flex-col items-center justify-center gap-2 sm:flex-row sm:justify-between sm:gap-5 xl:gap-8">
+          <span class="w-full p-0 text-[0.75rem] font-semibold md:text-small sm:w-fit [&amp;>a]:no-underline [&amp;>a]:text-text-primary"><a href="/blog/">All blog posts</a></span><ul class="hidden xl:flex list-none justify-end gap-x-4 xl:gap-x-5 relative mt-0 w-fit flex-nowrap bg-transparent ml-auto"><li class="px-4 py-3 text-[0.875rem] lg:text-[0.75rem] lg:p-0 lg:font-medium"><a href="/category/ai-news-features/" class="no-underline text-text-primary">AI news &amp; features</a>
+                </li><li class="px-4 py-3 text-[0.875rem] lg:text-[0.75rem] lg:p-0 lg:font-medium"><a href="/category/b2b-advertiser-news/" class="no-underline text-text-primary">B2B &amp; advertiser news</a>
+                </li><li class="px-4 py-3 text-[0.875rem] lg:text-[0.75rem] lg:p-0 lg:font-medium"><a href="/category/bat-creators-brave-rewards/" class="no-underline text-text-primary">BAT, creators, &amp; Brave Rewards</a>
+                </li><li class="px-4 py-3 text-[0.875rem] lg:text-[0.75rem] lg:p-0 lg:font-medium"><a href="/category/brave-search-news/" class="no-underline text-text-primary">Brave Search news</a>
+                </li><li class="px-4 py-3 text-[0.875rem] lg:text-[0.75rem] lg:p-0 lg:font-medium"><a href="/category/browser-performance/" class="no-underline text-text-primary">Browser performance</a>
+                </li><li class="px-4 py-3 text-[0.875rem] lg:text-[0.75rem] lg:p-0 lg:font-medium lg:hidden"><a href="/category/company-news/" class="no-underline text-text-primary">Company news</a>
+                </li><li class="px-4 py-3 text-[0.875rem] lg:text-[0.75rem] lg:p-0 lg:font-medium lg:hidden"><a href="/category/developers-community/" class="no-underline text-text-primary">Developers &amp; community</a>
+                </li><li class="px-4 py-3 text-[0.875rem] lg:text-[0.75rem] lg:p-0 lg:font-medium lg:hidden"><a href="/category/new-products-features/" class="no-underline text-text-primary">New products &amp; features</a>
+                </li><li class="px-4 py-3 text-[0.875rem] lg:text-[0.75rem] lg:p-0 lg:font-medium lg:hidden"><a href="/category/policy-legislation/" class="no-underline text-text-primary">Policy &amp; legislation</a>
+                </li><li class="px-4 py-3 text-[0.875rem] lg:text-[0.75rem] lg:p-0 lg:font-medium lg:hidden"><a href="/privacy-updates/" class="no-underline text-text-primary">Privacy updates</a>
+                </li><li class="px-4 py-3 text-[0.875rem] lg:text-[0.75rem] lg:p-0 lg:font-medium lg:hidden"><a href="/category/web3-crypto-nfts/" class="no-underline text-text-primary">Web3, crypto, &amp; NFTs</a>
+                </li><li class="px-4 py-3 text-[0.875rem] lg:text-[0.75rem] lg:p-0 lg:font-medium lg:hidden"><a href="/web-standards-at-brave/" class="no-underline text-text-primary">WebStandards@Brave</a>
+                </li></ul><leo-dropdown id="more-pages-dropdown" class="-js:hidden w-full sm:w-fit" placeholder="All topics">
+              <span slot="value"></span>
+              <span class="hidden" slot="value">All topics</span><leo-option value="AI news &amp; features" class="p-0 xl:hidden">
+                  <a href="/category/ai-news-features/" class="[all:unset] !font-normal !text-[14px] !block [padding:var(--leo-spacing-m)_var(--leo-spacing-xl)]">AI news &amp; features</a>
+                </leo-option><leo-option value="B2B &amp; advertiser news" class="p-0 xl:hidden">
+                  <a href="/category/b2b-advertiser-news/" class="[all:unset] !font-normal !text-[14px] !block [padding:var(--leo-spacing-m)_var(--leo-spacing-xl)]">B2B &amp; advertiser news</a>
+                </leo-option><leo-option value="BAT, creators, &amp; Brave Rewards" class="p-0 xl:hidden">
+                  <a href="/category/bat-creators-brave-rewards/" class="[all:unset] !font-normal !text-[14px] !block [padding:var(--leo-spacing-m)_var(--leo-spacing-xl)]">BAT, creators, &amp; Brave Rewards</a>
+                </leo-option><leo-option value="Brave Search news" class="p-0 xl:hidden">
+                  <a href="/category/brave-search-news/" class="[all:unset] !font-normal !text-[14px] !block [padding:var(--leo-spacing-m)_var(--leo-spacing-xl)]">Brave Search news</a>
+                </leo-option><leo-option value="Browser performance" class="p-0 xl:hidden">
+                  <a href="/category/browser-performance/" class="[all:unset] !font-normal !text-[14px] !block [padding:var(--leo-spacing-m)_var(--leo-spacing-xl)]">Browser performance</a>
+                </leo-option><leo-option value="Company news" class="p-0">
+                  <a href="/category/company-news/" class="[all:unset] !font-normal !text-[14px] !block [padding:var(--leo-spacing-m)_var(--leo-spacing-xl)]">Company news</a>
+                </leo-option><leo-option value="Developers &amp; community" class="p-0">
+                  <a href="/category/developers-community/" class="[all:unset] !font-normal !text-[14px] !block [padding:var(--leo-spacing-m)_var(--leo-spacing-xl)]">Developers &amp; community</a>
+                </leo-option><leo-option value="New products &amp; features" class="p-0">
+                  <a href="/category/new-products-features/" class="[all:unset] !font-normal !text-[14px] !block [padding:var(--leo-spacing-m)_var(--leo-spacing-xl)]">New products &amp; features</a>
+                </leo-option><leo-option value="Policy &amp; legislation" class="p-0">
+                  <a href="/category/policy-legislation/" class="[all:unset] !font-normal !text-[14px] !block [padding:var(--leo-spacing-m)_var(--leo-spacing-xl)]">Policy &amp; legislation</a>
+                </leo-option><leo-option value="Privacy updates" class="p-0">
+                  <a href="/privacy-updates/" class="[all:unset] !font-normal !text-[14px] !block [padding:var(--leo-spacing-m)_var(--leo-spacing-xl)]">Privacy updates</a>
+                </leo-option><leo-option value="Web3, crypto, &amp; NFTs" class="p-0">
+                  <a href="/category/web3-crypto-nfts/" class="[all:unset] !font-normal !text-[14px] !block [padding:var(--leo-spacing-m)_var(--leo-spacing-xl)]">Web3, crypto, &amp; NFTs</a>
+                </leo-option><leo-option value="WebStandards@Brave" class="p-0">
+                  <a href="/web-standards-at-brave/" class="[all:unset] !font-normal !text-[14px] !block [padding:var(--leo-spacing-m)_var(--leo-spacing-xl)]">WebStandards@Brave</a>
+                </leo-option><div slot="right-icon" class="icon block" style="--icon-url: url('/leo-icons/arrow-small-down.svg');"></div>
+            </leo-dropdown></div>
+      </div></header>
+</div>
+        
+
+        <main class="site-main layout">
+            
+            
+  <article class="full-bleed -mt-8">
+    
+
+<header class="hero text-white [&amp;_a]:text-white full-bleed layout py-10 md:py-16 lg:py-20 relative bg-text-interactive ">
+
+    
+        <nav aria-label="Breadcrumb" class="uppercase flex items-center gap-1 mb-4 text-desktop-small">
+            <a href="/blog/" class="no-underline font-semibold">
+                Blog
+            </a>
+                    <span class="text-white font-normal" aria-hidden="true">&gt;</span>
+                    <a href="/category/brave-search-news/" class="no-underline font-semibold">
+                        Brave Search news
+                    </a>
+        </nav>
+        <h1 class="text-display-mobile-h1 md:text-display-tablet-h2 lg:text-display-h3 mb-4">
+            Brave Software announces availability of the Brave Search API in the new AWS Marketplace AI Agents and Tools category
+        </h1>
+        <div class="article-meta flex flex-col gap-2 justify-self-start">
+                <p class="text-desktop-small">
+    <span class="font-semibold uppercase">
+      Published
+      <time datetime="2025-07-16">
+        Jul 16, 2025
+      </time>
+    </span>
+  </p>
+<div class="my-2 flex gap-2">
+<a title="Share on X (formerly Twitter)" aria-label="Share on X (formerly Twitter)" class="bg-white 
+           hover:bg-black 
+           [&amp;_span]:bg-black 
+           [&amp;_span]:hover:bg-white 
+           rounded-full w-[30px] h-[30px] 
+           flex justify-center items-center text-current 
+           transition-colors duration-200 ease-in-out" target="_blank" rel="noreferrer noopener nofollow" href="https://twitter.com/intent/tweet?text=Brave%20Search%20API%20available%20in%20the%20new%20AI%20Agents%20and%20Tools%20category%20of%20AWS%20Marketplace,%20providing%20real-time%20Web%20data%20for%20AI,%20LLMs,%20and%20search%20applications.&amp;via=brave&amp;url=https://brave.com/blog/search-api-aws-marketplace/" data-theme="light">
+    <span class="sr-only">Share on X (formerly Twitter)</span>
+    <span class="icon [--icon-size:0.875rem] [--icon-url:url('/leo-icons/social-x-nobackground.svg')]" aria-hidden="true"></span>
+</a>
+
+<a title="Share on Reddit" aria-label="Share on Reddit" class="bg-white 
+           hover:bg-black 
+           [&amp;_span]:bg-black 
+           [&amp;_span]:hover:bg-white 
+           rounded-full w-[30px] h-[30px] 
+           flex justify-center items-center text-current 
+           transition-colors duration-200 ease-in-out" target="_blank" rel="noreferrer noopener nofollow" href="https://reddit.com/submit?url=https://brave.com/blog/search-api-aws-marketplace/&amp;title=Brave%20Search%20API%20available%20in%20the%20new%20AI%20Agents%20and%20Tools%20category%20of%20AWS%20Marketplace,%20providing%20real-time%20Web%20data%20for%20AI,%20LLMs,%20and%20search%20applications." data-theme="light">
+    <span class="sr-only">Share on Reddit</span>
+    <span class="icon [--icon-size:0.875rem] [--icon-url:url('/leo-icons/social-reddit-nobackground.svg')]" aria-hidden="true"></span>
+</a>
+
+<a title="Share on Telegram" aria-label="Share on Telegram" class="bg-white 
+           hover:bg-black 
+           [&amp;_span]:bg-black 
+           [&amp;_span]:hover:bg-white 
+           rounded-full w-[30px] h-[30px] 
+           flex justify-center items-center text-current 
+           transition-colors duration-200 ease-in-out" target="_blank" rel="noreferrer noopener nofollow" href="https://t.me/share/url?url=https://brave.com/blog/search-api-aws-marketplace/&amp;text=Brave%20Search%20API%20available%20in%20the%20new%20AI%20Agents%20and%20Tools%20category%20of%20AWS%20Marketplace,%20providing%20real-time%20Web%20data%20for%20AI,%20LLMs,%20and%20search%20applications." data-theme="light">
+    <span class="sr-only">Share on Telegram</span>
+    <span class="icon [--icon-size:0.875rem] [--icon-url:url('/leo-icons/social-telegram-nobackground.svg')]" aria-hidden="true"></span>
+</a>
+
+<a title="Share on LinkedIn" aria-label="Share on LinkedIn" class="bg-white 
+           hover:bg-black 
+           [&amp;_span]:bg-black 
+           [&amp;_span]:hover:bg-white 
+           rounded-full w-[30px] h-[30px] 
+           flex justify-center items-center text-current 
+           transition-colors duration-200 ease-in-out" target="_blank" rel="noreferrer noopener nofollow" href="https://www.linkedin.com/sharing/share-offsite/?url=https://brave.com/blog/search-api-aws-marketplace/" data-theme="light">
+    <span class="sr-only">Share on LinkedIn</span>
+    <span class="icon [--icon-size:0.875rem] [--icon-url:url('/leo-icons/social-linkedin-nobackground.svg')]" aria-hidden="true"></span>
+</a>
+</div>
+
+
+            
+            
+                <div class="flex gap-2">
+                    
+                        
+                            <a class="font-semibold no-underline bg-white !text-text-primary rounded-[0.5rem] px-4 py-1 text-[0.75rem] hover:bg-primitive-neutral-4 hover:!text-white transition-colors duration-200 ease-in-out" href="/category/brave-search-news/">Brave Search news</a>
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                        
+                    
+                </div>
+            
+        </div>
+    </header>
+
+    
+
+    <section class="article full-bleed layout track-article mt-10">
+      
+  
+
+
+
+
+
+
+
+
+
+
+<p>San Francisco, CA – July 16, 2025 – Brave Software, a leading provider of privacy-preserving browser, search engine, and productivity tools, today announced the availability of the Brave Search API in the new AI Agents and Tools category of AWS Marketplace. Customers can now use AWS Marketplace to easily discover, buy, and deploy AI agents solutions, including Brave’s Search API, using their AWS accounts, accelerating agent and agentic workflow development.</p>
+<p>The Brave Search API helps organizations supply their AI LLMs with real-time data, power agentic search, train foundation models, and create search-enabled software, and is for building applications that benefit from having access to the Web, going beyond the static knowledge of AI models. This enables customers to deploy their products with Web data that is fresh, reliable, and relevant, and offer the speed and reliability necessary for applications with millions of users around the world. With this release, anyone will be able to empower their agentic AI efforts with search capabilities without leaving their AWS accounts.</p>
+<p>“By offering the Brave Search API in AWS Marketplace, we’re providing customers with a streamlined way to access the only independent search API in the market, helping them buy and deploy agent solutions faster and more efficiently,” said Brian Brown, Chief Business Officer at Brave Software. “Our customers in foundation models, search engines, and publishing are already using these capabilities to power their chatbots, search grounding, and research tools, demonstrating the real-world value of the only commercially-available search engine API at the scale of the global Web. The Brave Search API currently supplies most of the top 10 AI LLMs with real-time Web search data, and for some of them, Brave is in fact the only search engine index supporting their AI answers.”</p>
+<p>The Brave Search API delivers essential capabilities including world-class search engine features based on our own independent index of the Web, packaged with our own ranking models, alongside specialized endpoints to adapt results, such as local results, images, and AI summaries, as well as up to five snippets from over 30 billion pages, picked in real time to maximize contextual relevance to a search.</p>
+<p>These features enable customers to access a rare data source: the search index of one of just three independent search engines at scale, and to benefit from its real-time nature grounded by over 100 million daily page updates. Brave offers customers a comprehensive solution, unlike competing options that provide smaller indexes, merely scrape the Web, suffer from high latencies, or are even at risk of being shut down due to their dependencies on third parties.</p>
+<p>With the availability of AI Agents and Tools in AWS Marketplace, customers can significantly accelerate their procurement process to drive AI innovation, reducing the time needed for vendor evaluations and complex negotiations. With centralized purchasing using AWS accounts, customers maintain visibility and control over licensing, payments, and access through AWS.</p>
+<p>Available as an API and Amazon Bedrock AgentCore <a href="https://aws.amazon.com/marketplace/pp/prodview-6yt3tbr7ucbjy" target="_blank" rel="noopener">container solution</a> for deployment, the Brave Search API supports the Model Context Protocol (MCP) for standardized use by LLMs. This enables customers to flexibly deploy agentic Web search within their AWS environment.</p>
+<p>To learn more about the Brave Search API in AWS Marketplace, visit <a href="https://aws.amazon.com/marketplace/pp/prodview-qjlabherxghtq" target="_blank" rel="noopener">https://aws.amazon.com/marketplace/pp/prodview-qjlabherxghtq</a>. To learn more about the new <em>Agents and Tools</em> category in AWS Marketplace, visit <a href="http://aws.amazon.com/marketplace/solutions/ai-agents-and-tools/" target="_blank" rel="noopener">http://aws.amazon.com/marketplace/solutions/ai-agents-and-tools/</a>.</p>
+<p><strong>About Brave Software</strong></p>
+<p>Brave Software provides a suite of tools—including the Brave browser and Brave Search—with industry-leading privacy and security protections. Brave Search is the fastest growing independent search engine since Bing and is the default search engine for most new users of the Brave browser, which now has over 90 million users. Brave Search offers a Search API so that other companies can power their search and AI apps. The Brave Search API is currently the single source of real-time data for some of the biggest AI LLMs.</p>
+<p>For more information, visit <a href="/">brave.com</a> or follow the company on X <a href="https://twitter.com/brave" target="_blank" rel="noopener">@brave</a>.</p>
+
+</section>
+
+    
+
+    
+
+    <div class="layout mb-28 mt-14 md:mt-24">
+      <aside aria-label="Share this article" class="flex gap-2">
+        
+<a title="Share on X (formerly Twitter)" aria-label="Share on X (formerly Twitter)" class="bg-text-interactive p-2 
+           hover:bg-white 
+           [&amp;_span]:bg-white 
+           [&amp;_span]:hover:bg-text-interactive p-2 
+           rounded-full w-[30px] h-[30px] 
+           flex justify-center items-center text-current 
+           transition-colors duration-200 ease-in-out" target="_blank" rel="noreferrer noopener nofollow" href="https://twitter.com/intent/tweet?text=Brave%20Search%20API%20available%20in%20the%20new%20AI%20Agents%20and%20Tools%20category%20of%20AWS%20Marketplace,%20providing%20real-time%20Web%20data%20for%20AI,%20LLMs,%20and%20search%20applications.&amp;via=brave&amp;url=https://brave.com/blog/search-api-aws-marketplace/" data-theme="light">
+    <span class="sr-only">Share on X (formerly Twitter)</span>
+    <span class="icon [--icon-size:0.875rem] [--icon-url:url('/leo-icons/social-x-nobackground.svg')]" aria-hidden="true"></span>
+</a>
+
+<a title="Share on Reddit" aria-label="Share on Reddit" class="bg-text-interactive p-2 
+           hover:bg-white 
+           [&amp;_span]:bg-white 
+           [&amp;_span]:hover:bg-text-interactive p-2 
+           rounded-full w-[30px] h-[30px] 
+           flex justify-center items-center text-current 
+           transition-colors duration-200 ease-in-out" target="_blank" rel="noreferrer noopener nofollow" href="https://reddit.com/submit?url=https://brave.com/blog/search-api-aws-marketplace/&amp;title=Brave%20Search%20API%20available%20in%20the%20new%20AI%20Agents%20and%20Tools%20category%20of%20AWS%20Marketplace,%20providing%20real-time%20Web%20data%20for%20AI,%20LLMs,%20and%20search%20applications." data-theme="light">
+    <span class="sr-only">Share on Reddit</span>
+    <span class="icon [--icon-size:0.875rem] [--icon-url:url('/leo-icons/social-reddit-nobackground.svg')]" aria-hidden="true"></span>
+</a>
+
+<a title="Share on Telegram" aria-label="Share on Telegram" class="bg-text-interactive p-2 
+           hover:bg-white 
+           [&amp;_span]:bg-white 
+           [&amp;_span]:hover:bg-text-interactive p-2 
+           rounded-full w-[30px] h-[30px] 
+           flex justify-center items-center text-current 
+           transition-colors duration-200 ease-in-out" target="_blank" rel="noreferrer noopener nofollow" href="https://t.me/share/url?url=https://brave.com/blog/search-api-aws-marketplace/&amp;text=Brave%20Search%20API%20available%20in%20the%20new%20AI%20Agents%20and%20Tools%20category%20of%20AWS%20Marketplace,%20providing%20real-time%20Web%20data%20for%20AI,%20LLMs,%20and%20search%20applications." data-theme="light">
+    <span class="sr-only">Share on Telegram</span>
+    <span class="icon [--icon-size:0.875rem] [--icon-url:url('/leo-icons/social-telegram-nobackground.svg')]" aria-hidden="true"></span>
+</a>
+
+<a title="Share on LinkedIn" aria-label="Share on LinkedIn" class="bg-text-interactive p-2 
+           hover:bg-white 
+           [&amp;_span]:bg-white 
+           [&amp;_span]:hover:bg-text-interactive p-2 
+           rounded-full w-[30px] h-[30px] 
+           flex justify-center items-center text-current 
+           transition-colors duration-200 ease-in-out" target="_blank" rel="noreferrer noopener nofollow" href="https://www.linkedin.com/sharing/share-offsite/?url=https://brave.com/blog/search-api-aws-marketplace/" data-theme="light">
+    <span class="sr-only">Share on LinkedIn</span>
+    <span class="icon [--icon-size:0.875rem] [--icon-url:url('/leo-icons/social-linkedin-nobackground.svg')]" aria-hidden="true"></span>
+</a>
+
+      </aside>
+        <nav aria-label="Article navigation" class="mt-12 flex flex-row flex-wrap justify-between gap-4 uppercase text-text-primary text-desktop-small [&amp;_a]:text-text-interactive [&amp;_a]:no-underline">
+          
+            <div>
+              Previous:
+              <a href="/blog/rewards-partners-june/">Brave Rewards 3.0 Partner Program:…</a>
+            </div>
+          
+          
+            <div>
+              Next:
+              <a href="/blog/brave-android-one-eight-zero-plus-performance/">Brave for Android continues to…</a>
+            </div>
+          
+        </nav>
+      </div>
+  </article>
+    <section class="pb-20">
+      
+    <h2 class="text-text-primary text-display-desktop-h4 md:text-display-desktop-h3 mb-6">Related articles</h2><div class="flex flex-col gap-6">
+    
+        <article class="rounded-xl drop-shadow-[0_1px_4px_rgba(0,0,0,0.1)] bg-container-background p-10 text-text-primary no-underline">
+            <h3 class="text-display-mobile-h3 md:text-display-desktop-h4 mb-3">
+                
+                    <a href="https://brave.com/blog/ai-grounding/" class="no-underline text-text-primary">
+                        Introducing AI Grounding with Brave Search API, providing enhanced search performance in AI applications
+                    </a>
+                
+            </h3>
+            
+                
+                    <p class="text-desktop-small text-neutral-30 my-3 uppercase">Aug 5, 2025</p>
+            <p>With AI Grounding, responses are anchored in high-quality, factual information from verifiable Web sources, thus reducing hallucinations and responding more appropriately to nuanced inputs.</p>
+            
+                <a href="https://brave.com/blog/ai-grounding/" class="mt-4 leoButton isOutline isMedium inline-block w-fit">Read this article</a>
+        </article>
+        <article class="rounded-xl drop-shadow-[0_1px_4px_rgba(0,0,0,0.1)] bg-container-background p-10 text-text-primary no-underline">
+            <h3 class="text-display-mobile-h3 md:text-display-desktop-h4 mb-3">
+                
+                    <a href="https://brave.com/blog/2025-search-ads-update/" class="no-underline text-text-primary">
+                        Brave Search Ads report massive 1500% growth in click volume alongside 80% increase in organic searches in 2024
+                    </a>
+                
+            </h3>
+            
+                
+                    <p class="text-desktop-small text-neutral-30 my-3 uppercase">Feb 26, 2025</p>
+            <p>Last year we launched Brave Search Ads in multiple countries. Today we share an update and upcoming plans for expansion.</p>
+            
+                <a href="https://brave.com/blog/2025-search-ads-update/" class="mt-4 leoButton isOutline isMedium inline-block w-fit">Read this article</a>
+        </article>
+        <article class="rounded-xl drop-shadow-[0_1px_4px_rgba(0,0,0,0.1)] bg-container-background p-10 text-text-primary no-underline">
+            <h3 class="text-display-mobile-h3 md:text-display-desktop-h4 mb-3">
+                
+                    <a href="https://brave.com/blog/search-rerank/" class="no-underline text-text-primary">
+                        Introducing Rerank: a fast, easy way for users to customize Brave Search rankings
+                    </a>
+                
+            </h3>
+            
+                
+                    <p class="text-desktop-small text-neutral-30 my-3 uppercase">Jan 23, 2025</p>
+            <p>Today we're excited to announce Rerank, a simple yet powerful feature to customize search rankings by boosting or removing domains from search results.</p>
+            
+                <a href="https://brave.com/blog/search-rerank/" class="mt-4 leoButton isOutline isMedium inline-block w-fit">Read this article</a>
+        </article>
+</div>
+    </section>
+  
+
+        </main>
+        
+<div id="persistent-cta" class="transition transform duration-150 gradient--dark-purple-purple text-center sticky bottom-0 w-full min-[1300px]:hidden brave:hidden safari:mobile:hidden -mb-1 z-30">
+    <div class="-android:hidden">
+      <a data-track-event="" data-event-category="Research" data-event-action="Persistent Download Button" data-event-name="Persistent Download Button" data-platform="android" class="download py-4 flex justify-center" data-build-channel="release" data-allows-dynamic-ref-code="true" href="https://laptop-updates.brave.com/download/android/BRV002?bitness=64"><img class="h-[48px]" src="/static-assets/images/optimized/playstore.en.png" alt="Google Play Store button"></a>
+  </div>
+  <div class="-ios:hidden">
+      <a data-track-event="" data-event-category="Research" data-event-action="Persistent Download Button" data-event-name="Persistent Download Button" data-platform="ios" class="download py-4 flex justify-center" data-build-channel="release" data-allows-dynamic-ref-code="true" href="https://laptop-updates.brave.com/download/ios/BRV002?bitness=64"><img class="h-[48px]" src="/static-assets/images/optimized/app-store-badge.en.png" alt="Apple App Store button"></a>
+  </div>
+    <a data-track-event="" data-event-category="Research" data-event-action="Persistent Download Button" data-event-name="Persistent Download Button" data-show-platform="false" class="download leoButton !text-white no-underline text-default !font-semibold !leading-5 block pt-6 pb-8 border-none mx-auto w-full max-w-full rounded-none hover:opacity-75 before:w-[1.3em] before:h-[1.3em] before:[mask-image:url(/leo-icons/download.svg)] before:[mask-repeat:no-repeat] before:[mask-position:center] before:bg-[currentColor] before:mr-[0.5em] before:align-bottom before:inline-block ios:hidden android:hidden transition-opacity duration-500" data-build-channel="release" data-allows-dynamic-ref-code="true" href="https://laptop-updates.brave.com/download/BRV002?bitness=64" data-theme="light"><span class="content">Get Brave</span></a>
+</div>
+        
+        <footer class="site-footer section pb-12 bg-primitive-blurple-35" data-theme="dark">
+    <div class="site-footer__container container">
+        <div class="site-footer__column">
+            <div class="site-footer__grouping">
+                <h4 class="site-footer__heading">Resources</h4>
+                <ul>
+                    <li><a href="https://support.brave.app/hc/en-us">Help center</a></li>
+                    <li><a href="https://community.brave.app" target="_blank" rel="noopener noreferrer">Community</a></li>
+                    <li><a href="/whats-new/">What's new in Brave?</a></li>
+                    <li><a href="/latest/">Release notes</a></li>
+                    <li><a href="https://status.brave.app" target="_blank" rel="noopener noreferrer">Status</a></li>
+                    <li><a href="/faq/">FAQs</a></li>
+                    <li><a href="/transparency/">Transparency report</a></li>
+                    <li><a href="https://store.brave.com">Merch store</a></li>
+                </ul>
+            </div>
+            <div class="site-footer__grouping">
+                <h4 class="site-footer__heading">Privacy policy</h4>
+                <ul>
+                    <li><a href="/privacy/browser/">Brave Browser</a></li>
+                    <li><a href="https://search.brave.com/help/privacy-policy">Brave Search</a></li>
+                    <li><a href="https://search.brave.com/help/brave-search-index-right-to-be-forgotten">Brave Search RTBF</a></li>
+                    <li><a href="/privacy/website/">Website &amp; email</a></li>
+                    <li><a href="/privacy/publishers-creators/">Publishers &amp; creators</a></li>
+                    <li><a href="/privacy/advertiser/">Advertisers</a></li>
+                    <li><a href="/privacy/ccpa/">CCPA</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="site-footer__column">
+            <div class="site-footer__grouping">
+                <h4 class="site-footer__heading">Browser</h4>
+                <ul>
+                    <li><a href="/download/">Desktop</a></li>
+                    <li><a href="/android/">Android</a></li>
+                    <li><a href="/ios/">iOS</a></li>
+                    <li><a href="/linux/">Linux</a></li>
+                    <li><a href="/download-beta/">Beta</a></li>
+                    <li><a href="/download-nightly/">Nightly</a></li>
+                </ul>
+            </div>
+            <div class="site-footer__grouping">
+                <h4 class="site-footer__heading">Search</h4>
+                <ul>
+                    <li><a href="https://search.brave.com/" target="_blank" rel="noopener noreferrer">Search the Web</a></li>
+                    <li><a href="https://search.brave.com/ask" target="_blank" rel="noopener noreferrer">Ask Brave</a></li>
+                    <li><a href="https://api-dashboard.search.brave.com/app/documentation/web-search/get-started" target="_blank" rel="noopener noreferrer">Brave Search API</a></li>
+                </ul>
+            </div>
+            <div class="site-footer__grouping">
+                <h4 class="site-footer__heading">Company</h4>
+                <ul>
+                    <li><a href="/about/">About</a></li>
+                    <li><a href="/blog/">Blog</a></li>
+                    <li><a href="/brave-branding-assets/">Brand assets</a></li>
+                    <li><a href="/careers/">Careers</a></li>
+                    <li><a href="/events/">Events</a></li>
+                    <li><a href="https://github.com/brave/" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+                    <li><a href="/research/">Research</a></li>
+                    <li><a href="/reviews/">Reviews</a></li>
+                    <li><a href="https://support.brave.app/hc/en-us/articles/4537609459469">Tor Onion address</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="site-footer__column">
+            <div class="site-footer__grouping">
+                <h4 class="site-footer__heading">Social media</h4>
+                <ul>
+                    <li><a href="https://www.reddit.com/r/brave_browser" target="_blank" rel="noopener noreferrer">Reddit</a></li>
+                    <li><a href="https://x.com/brave" target="_blank" rel="noopener noreferrer">X (formerly Twitter)</a></li>
+                    <li><a href="https://mastodon.social/@brave" target="_blank" rel="noopener noreferrer">Mastodon</a></li>
+                    <li><a href="https://bsky.app/profile/brave.com" target="_blank" rel="noopener noreferrer">Bluesky</a></li>
+                    <li><a href="https://www.facebook.com/BraveSoftware/" target="_blank" rel="noopener noreferrer">Facebook</a></li>
+                    <li><a href="https://www.youtube.com/bravesoftware" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                </ul>
+            </div>
+            <div class="site-footer__grouping">
+                <h4 class="site-footer__heading">Other products</h4>
+                <ul>
+                    <li><a href="/premium/">Brave premium</a></li>
+                    <li><a href="https://basicattentiontoken.org/" target="_blank" rel="noopener noreferrer">Basic Attention Token</a></li>
+                    <li><a href="/youtube-ad-blocker/">YouTube ad blocker</a></li>
+                    <li><a href="/ublock-origin-alternative/">uBlock Origin alternative</a></li>
+                    <li><a href="https://creators.brave.com/" target="_blank" rel="noopener noreferrer">Brave Creators</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="site-footer__column">
+            <div class="site-footer__grouping">
+                <h4 class="site-footer__heading">Advertise</h4>
+                <ul>
+                    <li><a href="/brave-ads/browser/">Browser Ads</a></li>
+                    <li><a href="/brave-ads/search/">Search Ads</a></li>
+                    <li><a href="https://ads.brave.com/" target="_blank" rel="noopener noreferrer">Ads Dashboard</a></li>
+                </ul>
+            </div>
+            <div class="site-footer__grouping pb-4">
+                <h4 class="site-footer__heading">Contact</h4>
+                <h5 class="site-footer__sub-heading">Support</h5>
+                <ul>
+                    <li><a href="https://community.brave.app/" target="_blank" rel="noopener noreferrer">community.brave.app</a></li>
+                    <li><a href="mailto:user-support@brave.com">user-support@brave.com</a></li>
+                </ul>
+                <h5 class="site-footer__sub-heading">Advertising</h5>
+                <a target="_blank" class="brave-tooltip-parent" href="mailto:adsales@brave.com" rel="noopener noreferrer">adsales@brave.com <span class="brave-tooltip">Please only use this email address if you are interested in purchasing advertising with Brave. For support, please visit community.brave.app.</span></a>
+                <h5 class="site-footer__sub-heading">Business</h5>
+                <a href="mailto:bizdev@brave.com">bizdev@brave.com</a>
+                <h5 class="site-footer__sub-heading">Press</h5>
+                <a href="mailto:press@brave.com">press@brave.com</a>
+            </div>
+            <div class="site-footer__grouping">
+                <h4 class="site-footer__heading">Developer resources</h4>
+                <ul>
+                    <li><a href="https://wallet-docs.brave.com/" target="_blank" rel="noopener noreferrer">Brave Wallet docs</a></li>
+                    <li><a href="https://api-dashboard.search.brave.com/app/documentation/web-search/get-started" target="_blank" rel="noopener noreferrer">Brave Search API docs</a></li>
+                    <li><a href="https://github.com/brave/brave-search-mcp-server" target="_blank" rel="noopener noreferrer">MCP Server</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="site-footer__column">
+            <div class="site-footer__grouping">
+                <h4 class="site-footer__heading">Offices</h4>
+                <p class="font-semibold leading-5 text-text-primary">Brave San Francisco<br>
+                580 Howard St. Unit 402,<br> San Francisco, CA 94105</p>
+            </div>
+            <div class="site-footer__grouping leading-8 mt-4">
+                <label for="language-switcher">Choose a language</label>
+<div class="inline-block relative w-full">
+    <select name="language-switcher" id="language-switcher" class="block appearance-none w-full bg-gray-900 bg-container-highlight px-4 py-[0.375rem] pr-8 rounded rounded-m focus:outline-none focus:ring"><option selected="" value="en">English</option>
+            <option value="ja">日本語</option>
+            </select>
+    <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-2 text-gray-700 text-[currentColor]">
+        <svg class="fill-current fill-[currentColor] h-4 w-4" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><path d="M9.293 12.95l.707.707L15.657 8l-1.414-1.414L10 10.828 5.757 6.586 4.343 8z"></path></svg>
+    </div>
+</div>
+            </div>
+        </div>
+        <div class="w-full flex flex-wrap justify-center sm:justify-between pt-12 mt-6 border-t border-neutral-800">
+            <img src="/static-assets/images/brave-logo.svg" alt="Brave Software home" class="w-24 mb-4 sm:mb-0">
+            <div class="w-full sm:w-auto text-center sm:text-right">
+                <a title="Terms of Use" href="/terms-of-use/">Terms of use</a> | <a title="Report a Security Issue" href="https://hackerone.com/brave" target="_blank" rel="noopener noreferrer">Report a security issue</a>
+                <small class="block">© 2015 - 2025 Brave Software, Inc. | All rights reserved</small>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    </div>
+
+    
+
+
+
+    <div id="interstitial" class="ie:hidden -desktop:hidden linux:hidden perfundo__overlay flex transition-opacity duration-300 ease-in opacity-0 invisible open:opacity-100 open:visible group overflow-y-auto overflow-x-hidden text-text-primary" data-theme="light">
+        <section class="bg-white overflow-y-auto py-8 px-4 lg:p-16 relative max-w-[1360px] w-[calc(100%-5rem)] rounded-[1rem] z-1001">
+            
+                <button class="close absolute right-8 lg:right-0 lg:w-24" aria-label="close modal"><img src="/static-assets/icons/close-icon.svg" alt="close"></button>
+            
+            <div class="layout">
+                <img src="/static-assets/images/brave-logo-sans-text.svg" alt="Brave logo" class="w-[42px]">
+                <h3 class="text-display-h2 lg:text-display-h3 mt-[2.5rem]">Almost there…</h3>
+                <div class="-android:hidden">
+                    <h4 class="text-3xl font-semibold leading-10 tracking-tighter max-w-[582px] mb-8 mt-4 p-0">
+                        Please continue the installation of Brave in the
+                        <a data-platform="android" class="download" data-build-channel="release" data-allows-dynamic-ref-code="true" href="https://laptop-updates.brave.com/download/android/BRV002?bitness=64"><span class="content">Google Play app</span></a>.
+                    </h4>
+                </div>
+                <div class="-ios:hidden">
+                    <h4 class="text-3xl font-semibold leading-10 tracking-tighter max-w-[582px] mb-8 mt-4 p-0">
+                        Please continue the installation of Brave in the
+                        <a data-platform="ios" class="download" data-build-channel="release" data-allows-dynamic-ref-code="true" href="https://laptop-updates.brave.com/download/ios/BRV002?bitness=64"><span class="content">App Store</span></a>.
+                    </h4>
+                </div>
+                <div class="-desktop:hidden">
+                    <h4 class="lg:text-desktop-h4 max-w-[582px] mb-8 mt-4">You’re just 60 seconds away from the best privacy online</h4>
+                    <ol class="flex gap-4 flex-wrap flex-col lg:flex-row lg:flex-nowrap windows:chrome:hidden custom-list-numbers">
+                        <li class="flex gap-4 items-center">
+                            <h5 class="text-h5 ">Download Brave</h5><div class="hidden lg:block w-[60px] h-[2px] bg-text-interactive mx-2"></div>
+                        </li>
+                        
+                        <li class="flex gap-4 items-center">
+                            <h5 class="text-h5 ">Run the installer</h5><div class="hidden lg:block w-[60px] h-[2px] bg-text-interactive mx-2"></div>
+                        </li>
+                        
+                        <li class="flex gap-4 items-center">
+                            <h5 class="text-h5 ">Import settings</h5>
+                        </li>
+                        
+                    </ol>
+                    <ol class="grid lg:grid-cols-3 gap-10 pb-4 -windows:hidden -chrome:hidden">
+                        
+                            <li class="border-2 rounded-[1rem] overflow-hidden grid grid-rows-1">
+                                <div class="bg-page-background p-8">
+                                    <span class="uppercase font-bold text-[15px]">step 1</span>
+                                    <h5 class="text-desktop-h5 py-2">Download Brave</h5>
+                                    <p class="text-desktop-default">Open the installer from Chrome's downloads (it should be in the upper right corner of this window).</p>
+                                </div>
+                                <picture class="border-t-2 max-w-maxcontent">
+      <source srcset="/static-assets/images/optimized/interstitial-step-1.webp" type="image/webp">
+      <img src="/static-assets/images/optimized/interstitial-step-1.png" alt="" class="w-full" loading="lazy">
+    </picture>
+                            </li>
+                            <li class="border-2 rounded-[1rem] overflow-hidden grid grid-rows-1">
+                                <div class="bg-page-background p-8">
+                                    <span class="uppercase font-bold text-[15px]">step 2</span>
+                                    <h5 class="text-desktop-h5 py-2">Run the installer</h5>
+                                    <p class="text-desktop-default">If you're prompted to, click “Yes” in the User Access Control dialog.</p>
+                                </div>
+                                <picture class="border-t-2 max-w-maxcontent">
+      <source srcset="/static-assets/images/optimized/interstitial-step-2.webp" type="image/webp">
+      <img src="/static-assets/images/optimized/interstitial-step-2.png" alt="" class="w-full" loading="lazy">
+    </picture>
+                            </li>
+                            <li class="border-2 rounded-[1rem] overflow-hidden grid grid-rows-1">
+                                <div class="bg-page-background p-8">
+                                    <span class="uppercase font-bold text-[15px]">step 3</span>
+                                    <h5 class="text-desktop-h5 py-2">Import settings</h5>
+                                    <p class="text-desktop-default">Wait for the installation to finish, then import your browser settings from Chrome.</p>
+                                </div>
+                                <picture class="border-t-2 max-w-maxcontent">
+      <source srcset="/static-assets/images/optimized/interstitial-step-3.webp" type="image/webp">
+      <img src="/static-assets/images/optimized/interstitial-step-3.png" alt="" class="w-full" loading="lazy">
+    </picture>
+                            </li>
+                    </ol>
+                    <p class="my-4">If your download didn’t start automatically, click
+                        <span class="whitespace-nowrap"><a data-show-platform="false" class="download btn btn--medium btn--orange font-semibold transition-opacity duration-500" data-build-channel="release" data-allows-dynamic-ref-code="true" href="https://laptop-updates.brave.com/download/BRV002?bitness=64" data-theme="light"><span class="content">here</span></a>.</span>
+                    </p>
+                </div>
+                <p class="font-semibold"><a href="https://support.brave.app/hc/articles/360025390311" target="_blank" rel="noopener">Need help?</a></p>
+            </div>
+        </section>
+        <div id="mobile-qr-banner" class="fixed right-0 top-[40%] hidden lg:flex justify-center text-center flex-wrap border-2 border-r-0 p-4 pr-8 max-w-[150px] rounded-l-[1rem] bg-white translate-x-full group-open:translate-x-0 transition-transform group-open:delay-[4000ms] duration-200 ease-in">
+            <img class="h-20" src="/static-assets/images/interstitial-download-qr.png" alt="Download QR code">
+            <span class="uppercase text-small">Scan to get the app</span>
+        </div>
+    </div>
+
+
+
+
+    <script src="/static-assets/vendors/lodash.custom.min.js" defer=""></script>
+            
+            <script src="/js/3-delay-animations.52117dc3caa2efe969d724cfc404c3360109e18b1ae4bc3d8883cc9b85ecfae4.js" defer="" data-integrity="sha256-UhF9w8qi7+lp1yTPxATDNgEJ4Ysa5Lw9iIPMm4Xs+uQ="></script>
+        
+            
+            <script src="/js/5-set-download-urls.2f49befb18839c8a5c312ef78ddf8907432ab5f7631ad6395b0c2aa7240c5c32.js" defer="" data-integrity="sha256-L0m++xiDnIpcMS73jd+JB0MqtfdjGtY5WwwqpyQMXDI="></script>
+        
+            
+            <script src="/js/dev.730af03ea8ceb4d931331d7b8b5624ffabb540a8ce32625c718017c593720e4d.js" defer="" data-integrity="sha256-cwrwPqjOtNkxMx17i1Yk/6u1QKjOMmJccYAXxZNyDk0="></script>
+        
+            
+            <script src="/js/interstitial.ed54a6886dab8f7e38d1a18b72dd8100d64ccad1cb0094f216a5d86ebb5313f4.js" defer="" data-integrity="sha256-7VSmiG2rj3440aGLct2BANZMytHLAJTyFqXYbrtTE/Q="></script>
+        
+            
+            <script src="/js/navigation.687e211ccacac487f8dec2ee0d9dcb1412a8759655d6042ad0e39d10e0981682.js" defer="" data-integrity="sha256-aH4hHMrKxIf43sLuDZ3LFBKodZZV1gQq0OOdEOCYFoI="></script>
+        
+            
+            <script src="/js/persistent-cta.3f5b374cc534ecef75e27e966d568885a77a7063939e5d6e911d11362342b9ac.js" defer="" data-integrity="sha256-P1s3TMU07O914n6WbVaIhad6cGOTnl1ukR0RNiNCuaw="></script>
+        
+
+<tih-yeejhpkhncei></tih-yeejhpkhncei></body></html>
